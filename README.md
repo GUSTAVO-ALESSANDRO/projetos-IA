@@ -8,23 +8,23 @@ Este repositório tem como objetivo demonstrar tanto o funcionamento teórico do
 
 | Pasta | Projeto | Conteúdo principal |
 | --- | --- | --- |
-| [01-perceptron](https://www.google.com/search?q=./01-perceptron/) | Perceptron para Iris | Classificador binário feito do zero, one-vs-rest, normalização, acurácia e gráficos |
-| [02-knn](https://www.google.com/search?q=./02-knn/) | KNN para Iris | Implementação manual e scikit-learn, comparação de K, normalização, tempo e memória |
-| [03-kmeans](https://www.google.com/search?q=./03-kmeans/) | K-Means para Iris | Agrupamento manual e scikit-learn, cotovelo, silhouette, ARI, NMI e PCA |
-| [04-mlpclassifier](https://www.google.com/search?q=./04-mlpclassifier/) | MLP para Iris e Wine | Redes neurais manuais e MLPClassifier, backpropagation, comparação e gráficos |
-| [05-sistema-multiagentes](https://www.google.com/search?q=./05-sistema-multiagentes/) | Sistema Multiagentes | Supervisor, cotação, Wikipédia, alertas por CSV e envio de e-mail |
-| [06-agentes-othello](https://www.google.com/search?q=./06-agentes-othello/) | Agentes para Othello | Interface Pygame, agente LLM com LangGraph, Minimax com poda Alpha-Beta e análise de partidas |
-| [07-algoritmo-genetico](https://www.google.com/search?q=./07-algoritmo-genetico/) | Algoritmo Genético | Otimização de f(x) = x² - 3x + 4, roleta, cruzamento, mutação, elitismo e experimentos |
+| `01-perceptron/` | Perceptron para Iris | Classificador binário feito do zero, one-vs-rest, normalização, acurácia e gráficos |
+| `02-knn/` | KNN para Iris | Implementação manual e scikit-learn, comparação de K, normalização, tempo e memória |
+| `03-kmeans/` | K-Means para Iris | Agrupamento manual e scikit-learn, cotovelo, silhouette, ARI, NMI e PCA |
+| `04-mlpclassifier/` | MLP para Iris e Wine | Redes neurais manuais e MLPClassifier, backpropagation, comparação e gráficos |
+| `05-sistema-multiagentes/` | Sistema Multiagentes | Supervisor, cotação, Wikipédia, alertas por CSV e envio de e-mail |
+| `06-agentes-othello/` | Agentes para Othello | Interface Pygame, agente LLM com LangGraph, Minimax com poda Alpha-Beta e análise de partidas |
+| `07-algoritmo-genetico/` | Algoritmo Genético | Otimização de f(x) = x² - 3x + 4, roleta, cruzamento, mutação, elitismo e experimentos |
 
 ## README de cada projeto
 
-* [Perceptron](https://www.google.com/search?q=./01-perceptron/README.md)
-* [KNN](https://www.google.com/search?q=./02-knn/README.md)
-* [K-Means](https://www.google.com/search?q=./03-kmeans/README.md)
-* [MLPClassifier](https://www.google.com/search?q=./04-mlpclassifier/README.md)
-* [Sistema Multiagentes](https://www.google.com/search?q=./05-sistema-multiagentes/README.md)
-* [Agentes Othello](https://www.google.com/search?q=./06-agentes-othello/README.md)
-* [Algoritmo Genético](https://www.google.com/search?q=./07-algoritmo-genetico/README.md)
+* Perceptron: `01-perceptron/README.md`
+* KNN: `02-knn/README.md`
+* K-Means: `03-kmeans/README.md`
+* MLPClassifier: `04-mlpclassifier/README.md`
+* Sistema Multiagentes: `05-sistema-multiagentes/README.md`
+* Agentes Othello: `06-agentes-othello/README.md`
+* Algoritmo Genético: `07-algoritmo-genetico/README.md`
 
 ## Visão geral dos algoritmos
 
@@ -69,6 +69,7 @@ projetos-IA/
 |-- 06-agentes-othello/
 `-- 07-algoritmo-genetico/
 
+
 ```
 
 ## Preparação geral do ambiente
@@ -82,6 +83,7 @@ python -m venv venv
 .\venv\Scripts\Activate.ps1
 python -m pip install --upgrade pip
 
+
 ```
 
 ### Windows - Prompt de Comando
@@ -90,6 +92,7 @@ python -m pip install --upgrade pip
 python -m venv venv
 venv\Scripts\activate.bat
 python -m pip install --upgrade pip
+
 
 ```
 
@@ -100,12 +103,14 @@ python3 -m venv venv
 source venv/bin/activate
 python3 -m pip install --upgrade pip
 
+
 ```
 
 Cada README filho informa o comando de instalação próprio. Para desativar o ambiente virtual, use:
 
 ```bash
 deactivate
+
 
 ```
 
